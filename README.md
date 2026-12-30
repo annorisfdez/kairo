@@ -4,13 +4,13 @@
   <p><strong>Real-Time Navier-Stokes Fluid Simulation + Raymarched GLSL Shaders + Rapier 3D Physics + GSAP Choreography in Next.js 14 — Built for 60 FPS Awwwards-Level Spatial Web.</strong></p>
   <p><sub><em>Experiencia Web Espacial 3D · Estética Dark Luxury · Arquitectura dual DOM + WebGL</em></sub></p>
   <p>
-    <a href="https://annoris.github.io/kairo/"><img src="https://img.shields.io/badge/🚀%20LIVE%20DEMO-annoris.github.io%2Fkairo-FF5722?style=for-the-badge&labelColor=0B0C10" alt="Live Demo" /></a>
-    <a href="https://github.com/annoris/kairo/stargazers"><img src="https://img.shields.io/github/stars/annoris/kairo?style=for-the-badge&color=E5C17B&labelColor=0B0C10" alt="GitHub Stars" /></a>
+    <a href="https://annorisfdez.github.io/kairo/"><img src="https://img.shields.io/badge/🚀%20LIVE%20DEMO-annorisfdez.github.io%2Fkairo-FF5722?style=for-the-badge&labelColor=0B0C10" alt="Live Demo" /></a>
+    <a href="https://github.com/annorisfdez/kairo/stargazers"><img src="https://img.shields.io/github/stars/annoris/kairo?style=for-the-badge&color=E5C17B&labelColor=0B0C10" alt="GitHub Stars" /></a>
     <img src="https://img.shields.io/badge/Next.js_14_%7C_Three.js-WebGL%2FGLSL-0B0C10?style=for-the-badge&logo=threedotjs&logoColor=E5C17B" alt="Next.js 14 & Three.js" />
     <img src="https://img.shields.io/badge/Performance-60%20FPS-E5C17B?style=for-the-badge&labelColor=0B0C10" alt="60 FPS" />
   </p>
   <p>
-    <a href="https://annoris.github.io/kairo/"><strong>🚀 Live Demo</strong></a> ·
+    <a href="https://annorisfdez.github.io/kairo/"><strong>🚀 Live Demo</strong></a> ·
     <a href="#-whats-inside-the-engine-curiosity-teasers">Engine Teasers</a> ·
     <a href="#-performance--architecture-scorecard">Benchmarks</a> ·
     <a href="#-explore-the-public-kairo-visual-vault">Visual Vault</a> ·
@@ -20,7 +20,7 @@
 </div>
 
 <div align="center">
-  <a href="https://annoris.github.io/kairo/">
+  <a href="https://annorisfdez.github.io/kairo/">
     <img src="./kairo/kairo-preview.gif" alt="KAIRO Live Showcase" width="100%" />
   </a>
   <br />
@@ -177,7 +177,7 @@ Every HD editorial visual, brand SVG, and case-study artwork is **openly browsab
 
 ## 🔒 Unlock `annoris/kairo-pro` (Full Downloadable Source Code)
 
-This public repository (**[`annoris/kairo`](https://github.com/annoris/kairo)**) showcases the **architecture, live GIF preview, engine teasers, and the public [`kairo/`](./kairo/) visual vault**.
+This public repository (**[`annoris/kairo`](https://github.com/annorisfdez/kairo)**) showcases the **architecture, live GIF preview, engine teasers, and the public [`kairo/`](./kairo/) visual vault**.
 
 The **complete, production-ready, downloadable source code** (all Next.js 14 pages, custom GLSL shaders, Navier-Stokes FBO fluid solver, Rapier 3D scenes, GSAP/Lenis choreography, and build pipeline) lives in the private repository **`annoris/kairo-pro`** (invite-only; see [`CONTRIBUTING.md`](./CONTRIBUTING.md) for access & licensing).
 
@@ -185,8 +185,8 @@ The **complete, production-ready, downloadable source code** (all Next.js 14 pag
 
 We reward builders who add value to the community. **Star this repo and complete any one of these paths to receive an official GitHub collaborator invite to `annoris/kairo-pro`:**
 
-1. **🛠️ Submit a Valuable Pull Request** to [`annoris/kairo`](https://github.com/annoris/kairo) — architecture diagrams, GLSL/WebGL guides, performance notes, or translations.
-2. **🧠 Open a High-Signal Technical Issue** in [`annoris/kairo/issues`](https://github.com/annoris/kairo/issues) — deep UX/WebGL audit, shader optimization ideas, or accessibility improvements.
+1. **🛠️ Submit a Valuable Pull Request** to [`annoris/kairo`](https://github.com/annorisfdez/kairo) — architecture diagrams, GLSL/WebGL guides, performance notes, or translations.
+2. **🧠 Open a High-Signal Technical Issue** in [`annoris/kairo/issues`](https://github.com/annorisfdez/kairo/issues) — deep UX/WebGL audit, shader optimization ideas, or accessibility improvements.
 3. **🤝 Direct Collaboration / Sponsorship** — reach out via **[`CONTRIBUTING.md`](./CONTRIBUTING.md)** with your GitHub handle.
 
 👉 **Read [`CONTRIBUTING.md`](./CONTRIBUTING.md) for the exact step-by-step invite process.**
@@ -198,16 +198,16 @@ We reward builders who add value to the community. **Star this repo and complete
 Love spatial web, WebGL shaders, and creative engineering? Help put **KAIRO** on the radar:
 
 <div align="center">
-  <a href="https://twitter.com/intent/tweet?text=Just%20discovered%20KAIRO%20%E2%80%94%20Real-Time%20Navier-Stokes%20Fluid%20Simulation%20%2B%20GLSL%20Shaders%20%2B%20Rapier%203D%20Physics%20%2B%20GSAP%20in%20Next.js%2014%20%F0%9F%94%A5%20Built%20for%2060%20FPS%20Spatial%20Web%3A&url=https%3A%2F%2Fgithub.com%2Fannoris%2Fkairo&hashtags=WebGL,ThreeJS,NextJS,CreativeCoding,GSAP">
+  <a href="https://twitter.com/intent/tweet?text=Just%20discovered%20KAIRO%20%E2%80%94%20Real-Time%20Navier-Stokes%20Fluid%20Simulation%20%2B%20GLSL%20Shaders%20%2B%20Rapier%203D%20Physics%20%2B%20GSAP%20in%20Next.js%2014%20%F0%9F%94%A5%20Built%20for%2060%20FPS%20Spatial%20Web%3A&url=https%3A%2F%2Fgithub.com%2Fannorisfdez%2Fkairo&hashtags=WebGL,ThreeJS,NextJS,CreativeCoding,GSAP">
     <img src="https://img.shields.io/badge/Share%20on-X%20(Twitter)-0B0C10?style=for-the-badge&logo=x&logoColor=F2EFE9" alt="Share on X" />
   </a>
   &nbsp;
-  <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fgithub.com%2Fannoris%2Fkairo">
+  <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fgithub.com%2Fannorisfdez%2Fkairo">
     <img src="https://img.shields.io/badge/Share%20on-LinkedIn-0B0C10?style=for-the-badge&logo=linkedin&logoColor=E5C17B" alt="Share on LinkedIn" />
   </a>
   &nbsp;
-  <a href="https://github.com/annoris/kairo/stargazers">
-    <img src="https://img.shields.io/badge/Star%20Repo-annoris%2Fkairo-FF5722?style=for-the-badge&logo=github&logoColor=0B0C10" alt="Star annoris/kairo" />
+  <a href="https://github.com/annorisfdez/kairo/stargazers">
+    <img src="https://img.shields.io/badge/Star%20Repo-annorisfdez%2Fkairo-FF5722?style=for-the-badge&logo=github&logoColor=0B0C10" alt="Star annoris/kairo" />
   </a>
 </div>
 
@@ -218,23 +218,21 @@ Love spatial web, WebGL shaders, and creative engineering? Help put **KAIRO** on
 ### 🤖 AI & Local-First Business Automation
 | Repository | Focus & Highlights | Links |
 | :--- | :--- | :--- |
-| **[`aetheris`](https://github.com/annoris/aetheris)** | Zero-dependency AI Agent & Business Automation Platform (77 agents, 328 workflow skills, MCP & hooks dashboard) | [Repo](https://github.com/annoris/aetheris) · [Live Demo](https://annoris.github.io/aetheris/) |
-| **[`aurelia`](https://github.com/annoris/aurelia)** | Refined local-first web experience & design automation showcase | [Repo](https://github.com/annoris/aurelia) · [Live Demo](https://annoris.github.io/aurelia/) |
-| **[`lumenpitch`](https://github.com/annoris/lumenpitch)** | AI-assisted pitch deck & interactive presentation studio | [Repo](https://github.com/annoris/lumenpitch) · [Live Demo](https://annoris.github.io/lumenpitch/) |
-| **[`tabvento`](https://github.com/annoris/tabvento)** | Local-first browser tab & workspace organizer built for focus and speed | [Repo](https://github.com/annoris/tabvento) · [Live Demo](https://annoris.github.io/tabvento/) |
-| **[`trading-bauhaus-journal`](https://github.com/annoris/trading-bauhaus-journal)** | Bauhaus-inspired local-first trading journal & performance analytics | [Repo](https://github.com/annoris/trading-bauhaus-journal) · [Live Demo](https://annoris.github.io/trading-bauhaus-journal/) |
+| **[`aetheris`](https://github.com/annorisfdez/aetheris)** | Zero-dependency AI Agent & Business Automation Platform (77 agents, 328 workflow skills, MCP & hooks dashboard) | [Repo](https://github.com/annorisfdez/aetheris) · [Live Demo](https://annorisfdez.github.io/aetheris/) |
+| **[`aurelia`](https://github.com/annorisfdez/aurelia)** | Refined local-first web experience & design automation showcase | [Repo](https://github.com/annorisfdez/aurelia) · [Live Demo](https://annorisfdez.github.io/aurelia/) |
+| **[`lumenpitch`](https://github.com/annorisfdez/lumenpitch)** | AI-assisted pitch deck & interactive presentation studio | [Repo](https://github.com/annorisfdez/lumenpitch) · [Live Demo](https://annorisfdez.github.io/lumenpitch/) |
+| **[`tabvento`](https://github.com/annorisfdez/tabvento)** | Local-first browser tab & workspace organizer built for focus and speed | [Repo](https://github.com/annorisfdez/tabvento) · [Live Demo](https://annorisfdez.github.io/tabvento/) |
+| **[`trading-bauhaus-journal`](https://github.com/annorisfdez/trading-bauhaus-journal)** | Bauhaus-inspired local-first trading journal & performance analytics | [Repo](https://github.com/annorisfdez/trading-bauhaus-journal) · [Live Demo](https://annorisfdez.github.io/trading-bauhaus-journal/) |
 
 ### 🎨 Creative Engineering & 60 FPS Experiences
 | Repository | Stack & Craft Highlights | Links |
 | :--- | :--- | :--- |
-| **[`kairo`](https://github.com/annoris/kairo)** | Next.js 14 · Three.js · Real-Time Navier-Stokes GLSL Fluid + Rapier 3D Physics | [Repo](https://github.com/annoris/kairo) · [Live Demo](https://annoris.github.io/kairo/) |
-| **[`valence`](https://github.com/annoris/valence)** `[MIT]` | Zero-Bundler HTML5/CSS3/GSAP + Locomotive Scroll 60 FPS Venture Studio Template | [Repo](https://github.com/annoris/valence) · [Live Demo](https://annoris.github.io/valence/) |
-| **[`luma`](https://github.com/annoris/luma)** | Zero-Dep HTML5/CSS3/JS · 106 BPM Web Audio Synth + Pure-CSS Soda Can + Solana Pay | [Repo](https://github.com/annoris/luma) · [Live Demo](https://annoris.github.io/luma/) |
-| **[`valtor`](https://github.com/annoris/valtor)** | Vanilla ES Modules · GSAP 3.15 + Lenis 1.3 Swiss Luxury Automotive Flagship | [Repo](https://github.com/annoris/valtor) · [Live Demo](https://annoris.github.io/valtor/) |
-| **[`solterra`](https://github.com/annoris/solterra)** | React 19 · Vite 6 · Tailwind 4 · GSAP 3.13 ScrollSmoother + SplitText Preloader | [Repo](https://github.com/annoris/solterra) · [Live Demo](https://annoris.github.io/solterra/) |
-| **[`moxie`](https://github.com/annoris/moxie)** | Next.js 15 · React 19 · GSAP Inertia Physics + Elastic Cursor Bubbles + SVG Scribbles | [Repo](https://github.com/annoris/moxie) · [Live Demo](https://annoris.github.io/moxie/) |
-| **[`kineta`](https://github.com/annoris/kineta)** | Zero-Build ES Modules · Variable Font Proximity Physics + Pinned 3D Stack + Solana Pay | [Repo](https://github.com/annoris/kineta) · [Live Demo](https://annoris.github.io/kineta/) |
-| **[`solmora`](https://github.com/annoris/solmora)** `[MIT]` | Buildless HTML5/CSS3/JS · Spring-Damper Inclined Jar Orbit + Native `<dialog>` Modals | [Repo](https://github.com/annoris/solmora) · [Live Demo](https://annoris.github.io/solmora/) |
+| **[`kairo`](https://github.com/annorisfdez/kairo)** | Next.js 14 · Three.js · Real-Time Navier-Stokes GLSL Fluid + Rapier 3D Physics | [Repo](https://github.com/annorisfdez/kairo) · [Live Demo](https://annorisfdez.github.io/kairo/) |
+| **[`valence`](https://github.com/annorisfdez/valence)** `[MIT]` | Zero-Bundler HTML5/CSS3/GSAP + Locomotive Scroll 60 FPS Venture Studio Template | [Repo](https://github.com/annorisfdez/valence) · [Live Demo](https://annorisfdez.github.io/valence/) |
+| **[`valtor`](https://github.com/annorisfdez/valtor)** | Vanilla ES Modules · GSAP 3.15 + Lenis 1.3 Swiss Luxury Automotive Flagship | [Repo](https://github.com/annorisfdez/valtor) · [Live Demo](https://annorisfdez.github.io/valtor/) |
+| **[`solterra`](https://github.com/annorisfdez/solterra)** | React 19 · Vite 6 · Tailwind 4 · GSAP 3.13 ScrollSmoother + SplitText Preloader | [Repo](https://github.com/annorisfdez/solterra) · [Live Demo](https://annorisfdez.github.io/solterra/) |
+| **[`moxie`](https://github.com/annorisfdez/moxie)** | Next.js 15 · React 19 · GSAP Inertia Physics + Elastic Cursor Bubbles + SVG Scribbles | [Repo](https://github.com/annorisfdez/moxie) · [Live Demo](https://annorisfdez.github.io/moxie/) |
+| **[`solmora`](https://github.com/annorisfdez/solmora)** `[MIT]` | Buildless HTML5/CSS3/JS · Spring-Damper Inclined Jar Orbit + Native `<dialog>` Modals | [Repo](https://github.com/annorisfdez/solmora) · [Live Demo](https://annorisfdez.github.io/solmora/) |
 
 > ⭐ **Enjoying these builds?** Starring the repositories that inspire you helps independent **JAP INTERNATIONAL & Annoris** engineering reach more developers and designers worldwide.
 
