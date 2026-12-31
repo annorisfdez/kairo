@@ -1,212 +1,155 @@
 <div align="center">
   <img src="./kairo/logo.svg" alt="KAIRO Logo" width="180" />
+
   <h1>KAIRO — Spatial Web &amp; 3D Interactive Engine</h1>
-  <p><strong>Real-Time Navier-Stokes Fluid Simulation + Raymarched GLSL Shaders + Rapier 3D Physics + GSAP Choreography in Next.js 14 — Built for 60 FPS Awwwards-Level Spatial Web.</strong></p>
-  <p><sub><em>Experiencia Web Espacial 3D · Estética Dark Luxury · Arquitectura dual DOM + WebGL</em></sub></p>
+
   <p>
-    <a href="https://annorisfdez.github.io/kairo/"><img src="https://img.shields.io/badge/🚀%20LIVE%20DEMO-annorisfdez.github.io%2Fkairo-FF5722?style=for-the-badge&labelColor=0B0C10" alt="Live Demo" /></a>
-    <a href="https://github.com/annorisfdez/kairo/stargazers"><img src="https://img.shields.io/github/stars/annoris/kairo?style=for-the-badge&color=E5C17B&labelColor=0B0C10" alt="GitHub Stars" /></a>
-    <img src="https://img.shields.io/badge/Next.js_14_%7C_Three.js-WebGL%2FGLSL-0B0C10?style=for-the-badge&logo=threedotjs&logoColor=E5C17B" alt="Next.js 14 & Three.js" />
-    <img src="https://img.shields.io/badge/Performance-60%20FPS-E5C17B?style=for-the-badge&labelColor=0B0C10" alt="60 FPS" />
+    <strong>A 60 FPS spatial web portfolio combining a real-time GPU Navier-Stokes fluid simulation, procedural Perlin noise GLSL shaders, Rapier 3D WASM physics, and GSAP choreography inside a dual DOM + WebGL Next.js 14 architecture.</strong>
   </p>
+
   <p>
-    <a href="https://annorisfdez.github.io/kairo/"><strong>🚀 Live Demo</strong></a> ·
-    <a href="#-whats-inside-the-engine-curiosity-teasers">Engine Teasers</a> ·
-    <a href="#-performance--architecture-scorecard">Benchmarks</a> ·
-    <a href="#-explore-the-public-kairo-visual-vault">Visual Vault</a> ·
-    <a href="./ARCHITECTURE.md">Architecture</a> ·
-    <a href="#-unlock-annoriskairo-pro-full-downloadable-source-code">Unlock <code>kairo-pro</code></a>
+    <a href="https://annorisfdez.github.io/kairo/">
+      <img src="https://img.shields.io/badge/Live%20Demo-annorisfdez.github.io%2Fkairo-FF5722?style=for-the-badge&labelColor=0B0C10" alt="Live Demo" />
+    </a>
+    &nbsp;
+    <a href="https://github.com/annorisfdez/kairo">
+      <img src="https://img.shields.io/badge/GitHub-annorisfdez%2Fkairo-E5C17B?style=for-the-badge&labelColor=0B0C10" alt="GitHub Repository" />
+    </a>
+  </p>
+
+  <p>
+    <img src="https://img.shields.io/badge/Next.js-14-0B0C10?style=for-the-badge&logo=nextdotjs&logoColor=F2EFE9" alt="Next.js 14" />
+    <img src="https://img.shields.io/badge/Three.js-WebGL%20%2F%20GLSL-0B0C10?style=for-the-badge&logo=threedotjs&logoColor=E5C17B" alt="Three.js" />
+    <img src="https://img.shields.io/badge/Rapier%203D-WASM%20Physics-FF5722?style=for-the-badge&labelColor=0B0C10" alt="Rapier 3D" />
+    <img src="https://img.shields.io/badge/Lenis%20%2B%20GSAP-60%20FPS-E5C17B?style=for-the-badge&labelColor=0B0C10" alt="60 FPS" />
   </p>
 </div>
+
+---
 
 <div align="center">
   <a href="https://annorisfdez.github.io/kairo/">
-    <img src="./kairo/kairo-preview.gif" alt="KAIRO Live Showcase" width="100%" />
+    <img src="./kairo/kairo-preview.gif" alt="KAIRO WebGL fluid simulation and spatial 3D preview" width="100%" />
   </a>
   <br />
-  <h3>⭐ Star this repo if you love WebGL, GLSL Shaders &amp; Creative Engineering!</h3>
-  <sub><em>Si te apasiona el Creative Coding, Three.js y el diseño Dark Luxury, deja tu ⭐ arriba — impulsa el proyecto y ayuda a que más devs lo descubran.</em></sub>
+  <sub><em>Live preview recorded at 60 FPS — <a href="https://annorisfdez.github.io/kairo/">open the interactive demo</a>.</em></sub>
 </div>
 
 ---
 
-## 🔥 What's Inside the Engine (Curiosity Teasers)
+## What It Does
 
-Click any module below to peek under the hood of **KAIRO**'s dual **DOM + WebGL** engine — real production techniques distilled without spoilers:
-
-<details>
-<summary><strong>🌊 1. Real-Time Navier-Stokes Fluid Overlay (GPU Ping-Pong FBOs + <code>mix-blend-mode: difference</code>)</strong></summary>
-
-<br />
-
-Instead of a heavy canvas masking layer, KAIRO solves incompressible Navier-Stokes equations directly on the GPU (Splat → Curl → Vorticity → Divergence → Jacobi Pressure → Gradient Subtract → Advection) and composites the velocity field over editorial typography using `mix-blend-mode: difference`:
-
-```glsl
-// Simplified vorticity confinement & dye advection pass
-vec2 coord = vUv - uTexelSize * velocity.xy * dt;
-vec4 advected = texture2D(uSource, coord);
-gl_FragColor = advected / (1.0 + uDissipation * dt);
-```
-
-Because the fluid overlay blends optically with the `#0B0C10` obsidian canvas and `#F2EFE9` alabaster headlines, moving your cursor carves inverted chromatic ripples across text at a locked **60 FPS**.
-
-</details>
-
-<details>
-<summary><strong>🌋 2. Procedural Perlin Noise GLSL Shader &amp; Molten Vermilion (<code>#FF5722</code>) Ridges</strong></summary>
-
-<br />
-
-The full-viewport background isn't a compressed `.mp4` — it's a living **procedural GLSL fragment shader**. Multi-octave Perlin noise warps smoothly over time, elevating crest ridges into **Molten Vermilion (`#FF5722`)** and **Champagne Gold (`#E5C17B`)** accents over deep obsidian (`#0B0C10`):
-
-```glsl
-// Ridge-accentuated Perlin blend
-float ridge = smoothstep(0.45, 0.92, abs(snoise(vec3(vUv * 2.4, uTime * 0.12))));
-vec3 obsidian = vec3(0.043, 0.047, 0.063); // #0B0C10
-vec3 vermilion = vec3(1.0, 0.341, 0.133);  // #FF5722
-vec3 finalColor = mix(obsidian, vermilion, ridge * 0.28);
-```
-
-Zero video bandwidth overhead, infinite Retina sharpness on 5K displays.
-
-</details>
-
-<details>
-<summary><strong>⚡ 3. Rapier 3D WASM Physics — Interactive Hanging Badges &amp; Sliceable Stickers ("Fruit Ninja 3D")</strong></summary>
-
-<br />
-
-Powered by **`@react-three/rapier`** (Rust physics compiled to WebAssembly), interactive 3D badges hang from spring joints and respond to real cursor velocity impulses — while interactive stickers can be dynamically sliced mid-air like a **3D Fruit Ninja** micro-interaction without dropping a single frame on the main JS thread:
-
-```jsx
-<RigidBody colliders="hull" restitution={0.45} linearDamping={0.8}>
-  <InteractiveBadgeMesh onPointerMove={(e) => applyCursorImpulse(e.point)} />
-</RigidBody>
-```
-
-</details>
-
-<details>
-<summary><strong>🎭 4. Dynamic Dark Luxury Token Engine (Per-Project Chromatic Morphing)</strong></summary>
-
-<br />
-
-Opening any case study seamlessly morphs **both the CSS root tokens and the WebGL fluid shader uniform** in a single synchronized transition — and restores KAIRO's core Dark Luxury palette on exit:
-
-```js
-// Synchronized DOM + WebGL theme morphing on project route mount
-gsap.set('html', {
-  '--black': project.primary,       // #F2EFE9 Alabaster
-  '--white': project.secondary,     // Obsidian / Deep Indigo / Emerald Slate
-  '--fillColor': project.fillColor, // Dynamic highlight
-  '--menuColor': project.menuColor, // Kinetic accent
-});
-setFluidColor(project.fluidColor);  // Live GPU uniform update via Zustand
-```
-
-</details>
+**KAIRO** is a spatial web and creative-engineering showcase built with **Next.js 14**, **React Three Fiber**, **Three.js**, **Rapier 3D (WASM)**, and **GSAP**. It pairs an editorial Dark Luxury DOM layer with a persistent WebGL canvas running three real-time GPU systems: an incompressible **Navier-Stokes fluid overlay**, a procedural **Perlin noise GLSL shader** with Molten Vermilion (`#FF5722`) ridges, and interactive **Rapier 3D hanging badges and sliceable stickers**. Opening any of the 5 case studies dynamically morphs both CSS root tokens and live WebGL shader uniforms in sync.
 
 ---
 
-## 📊 Performance &amp; Architecture Scorecard
+## What Problem It Solves
 
-| Metric / Pillar | Result | Engineering Highlights |
-| :--- | :---: | :--- |
-| **WebGL Frame Rate** | **60 FPS Locked** | GPU FBO fluid solver + WASM Rapier physics + `Tempus` unified RAF loop |
-| **Static Route Generation** | **10 / 10 Routes** | Pre-rendered Next.js 14 pages + dynamic `[id]` static paths &amp; automated sitemap |
-| **External UI Library Bloat** | **0 KB** | Zero Tailwind/MUI/Chakra bloat — 100% bespoke SCSS Modules &amp; CSS Custom Properties |
-| **Brand &amp; Visual Identity** | **100% Bespoke** | Hand-crafted vector SVG wordmark (`logo.svg`), HD WebP vault, and JSON-LD SEO schema |
-| **Scroll &amp; Typography** | **Sub-Pixel Smooth** | Lenis damped inertia + GSAP `ScrollTrigger` contexts + `SplitType` line-by-line reveals |
+Heavy 3D showcase websites often drown visitors in massive background videos, slow initial loads, and disconnected canvas overlays that clash with HTML typography. **KAIRO** solves this by replacing compressed videos with **lightweight procedural GLSL shaders**, unifying scroll and GPU ticks inside a single **`Tempus` RAF loop**, and synchronizing CSS design tokens with WebGL uniforms through **Zustand** so all **10 static routes** feel seamless at 60 FPS.
 
 ---
 
-## 🧠 System Architecture
+## Who It's For
 
-```mermaid
-flowchart TB
-    User["User Input\n(Pointer Velocity · Wheel · Route)"] --> Lenis["Lenis Smooth Scroll\n+ Tempus Unified RAF"]
-    User --> Splat["Pointer Impulse Tracker"]
+- **Creative studios, spatial web agencies, and product labs** showcasing WebGL-native luxury experiences.
+- **Technical artists and creative developers** studying **ping-pong FBO fluid solvers**, **procedural noise shaders**, and **Rapier 3D WASM** inside Next.js.
+- **Frontend architects** exploring how to blend **Next.js static export (`10/10` routes)** with a persistent **React Three Fiber** canvas.
 
-    subgraph NextApp["Next.js 14 Dual-Layer Shell"]
-        Zustand["Zustand Store\n(isLoading · introOut · isMenuOpen · fluidColor)"]
-        DOM["Editorial DOM Layer\nGSAP ScrollTrigger · SplitType · Dark Luxury Tokens"]
-        R3F["Persistent WebGL Canvas\nReact Three Fiber + Postprocessing"]
-    end
+---
 
-    Lenis --> DOM
-    Zustand <--> DOM
-    Zustand <--> R3F
+## Key Features
 
-    subgraph GPU["Real-Time GPU & Physics Pipeline"]
-        Perlin["Perlin Noise GLSL Shader\n(Obsidian + Molten Vermilion)"]
-        Fluid["Navier-Stokes Fluid FBOs\n(mix-blend-mode: difference)"]
-        Rapier["Rapier 3D Physics (WASM)\n(Hanging Badges · Sliceable Stickers)"]
-    end
+- **Real-Time Navier-Stokes Fluid Overlay:** Solves Splat → Curl → Vorticity → Divergence → Jacobi Pressure → Gradient Subtract → Advection on GPU ping-pong FBOs, composited with `mix-blend-mode: difference` so cursor movement carves inverted ripples over typography.
+- **Procedural Perlin Noise GLSL Background:** Generates Molten Vermilion (`#FF5722`) and Champagne Gold (`#E5C17B`) ridges over Obsidian (`#0B0C10`) with zero video bandwidth and sharp rendering on Retina/5K displays.
+- **Rapier 3D WASM Physics Interactions:** Powers spring-jointed hanging 3D badges reactive to cursor velocity impulses plus mid-air sliceable stickers running off the main JS thread.
+- **Synchronized DOM + WebGL Theme Morphing:** Transitions CSS variables (`--black`, `--white`, `--fillColor`, `--menuColor`) and the GPU `fluidColor` uniform simultaneously via Zustand whenever navigating between case studies.
+- **Lenis + GSAP + `SplitType` Editorial Layer:** Smooth inertial scrolling and line-by-line typography reveals coordinated through a unified `Tempus` RAF loop.
+- **Zero UI Framework Bloat:** 100% bespoke SCSS Modules and CSS Custom Properties—no Tailwind, MUI, or Chakra runtime overhead.
 
-    Splat --> Fluid
-    R3F --> Perlin
-    R3F --> Fluid
-    R3F --> Rapier
+---
+
+## Tech Stack
+
+| Layer | Technology |
+| :--- | :--- |
+| **Framework** | Next.js 14 (static export, 10/10 pre-rendered routes) |
+| **3D & Shaders** | Three.js, React Three Fiber, custom GLSL (Perlin + Navier-Stokes FBOs) |
+| **Physics Engine** | `@react-three/rapier` (Rust physics compiled to WebAssembly) |
+| **State & Timing** | Zustand store + `Tempus` unified RAF loop |
+| **Scroll & Motion** | Lenis Smooth Scroll, GSAP `ScrollTrigger`, `SplitType` |
+| **Styling & Hosting** | Bespoke SCSS Modules & CSS Tokens · GitHub Pages (`gh-pages`) |
+
+---
+
+## Live Demo
+
+Explore the live interactive experience here: **[https://annorisfdez.github.io/kairo/](https://annorisfdez.github.io/kairo/)**
+
+**What to try:**
+1. Sweep your pointer across the **hero display typography** to watch the real-time **Navier-Stokes fluid overlay** distort and invert text dynamically.
+2. Open any of the **5 featured case studies** (`AURA ATELIER`, `SYNTHOS OS`, `MONOLITH CAD`, `VELOURA LABS`, `PULSAR ENGINE`) to watch both the DOM palette and WebGL fluid color morph together.
+3. Interact with the **hanging 3D badges** and scroll through the **Zurich studio & portrait editorial sections** to experience the damped Lenis + `SplitType` choreography.
+
+---
+
+## How to Install & Run Locally
+
+### Option 1 — Run the deployed static preview locally (quickest)
+
+```bash
+git clone --branch gh-pages https://github.com/annorisfdez/kairo.git
+cd kairo
+npx serve .
 ```
 
-> 📖 Want the full breakdown of shader passes, GSAP lifecycle cleanup, and Lenis integration? Read **[`ARCHITECTURE.md`](./ARCHITECTURE.md)**.
+### Option 2 — Run the Next.js 14 development environment (when working with full source)
+
+```bash
+npm install
+npm run dev
+```
+
+For production static builds, run `npm run build` (which triggers `postbuild` sitemap generation via `next-sitemap`). See [`ARCHITECTURE.md`](./ARCHITECTURE.md) for shader passes, GSAP cleanup patterns, and Lenis integration notes.
 
 ---
 
-## 🎨 Explore the Public `kairo/` Visual Vault
+## Key Screenshots
 
-Every HD editorial visual, brand SVG, and case-study artwork is **openly browsable inside [`./kairo/`](./kairo/)** — explore the folder freely to inspect the Dark Luxury art direction:
+### Editorial & Studio Imagery
 
-### Editorial &amp; Studio
+| Portrait (`kairo/portrait.webp`) | Zurich Studio (`kairo/hero-studio.webp`) | OpenGraph Showcase (`kairo/og.png`) |
+| :---: | :---: | :---: |
+| <img src="./kairo/portrait.webp" alt="KAIRO Portrait" width="260" /> | <img src="./kairo/hero-studio.webp" alt="KAIRO Zurich Studio" width="260" /> | <img src="./kairo/og.png" alt="KAIRO OpenGraph Visual" width="260" /> |
 
-| Portrait (`kairo/portrait.webp`) | Zurich Studio (`kairo/hero-studio.webp`) |
+### Featured Case Studies
+
+| AURA ATELIER (`aura-atelier.webp`) | SYNTHOS OS (`synthos-os.webp`) | MONOLITH CAD (`monolith-cad.webp`) |
+| :---: | :---: | :---: |
+| <img src="./kairo/aura-atelier.webp" alt="Aura Atelier" width="260" /> | <img src="./kairo/synthos-os.webp" alt="Synthos OS" width="260" /> | <img src="./kairo/monolith-cad.webp" alt="Monolith CAD" width="260" /> |
+| <sub>`#0B0C10` · `#E5C17B` · `#FF5722`</sub> | <sub>`#0E1017` · `#C4B5FD` · `#6366F1`</sub> | <sub>`#110E14` · `#FDE68A` · `#D97706`</sub> |
+
+| VELOURA LABS (`veloura-labs.webp`) | PULSAR ENGINE (`pulsar-engine.webp`) |
 | :---: | :---: |
-| <img src="./kairo/portrait.webp" alt="Kairo Vance Portrait" width="380" /> | <img src="./kairo/hero-studio.webp" alt="KAIRO Zurich Studio" width="380" /> |
-
-### 5 Featured Case Studies
-
-| Case Study | Discipline &amp; Dynamic Palette | HD Preview (`./kairo/`) |
-| :--- | :--- | :---: |
-| **AURA ATELIER** | Spatial 3D Flagship &amp; WebGL Interior Showroom<br/>`#0B0C10` · `#E5C17B` · `#FF5722` | <img src="./kairo/aura-atelier.webp" alt="Aura Atelier" width="340" /> |
-| **SYNTHOS OS** | Spatial AI Analytics &amp; Real-Time Control Engine<br/>`#0E1017` · `#C4B5FD` · `#6366F1` | <img src="./kairo/synthos-os.webp" alt="Synthos OS" width="340" /> |
-| **MONOLITH CAD** | Interactive 3D Architectural Modeling Platform<br/>`#110E14` · `#FDE68A` · `#D97706` | <img src="./kairo/monolith-cad.webp" alt="Monolith CAD" width="340" /> |
-| **VELOURA LABS** | Biotech Luxury Skincare Interactive Commerce<br/>`#0A1112` · `#67E8F9` · `#06B6D4` | <img src="./kairo/veloura-labs.webp" alt="Veloura Labs" width="340" /> |
-| **PULSAR ENGINE** | Real-Time Market Telemetry &amp; Data Visualization<br/>`#120E0D` · `#FDA4AF` · `#E11D48` | <img src="./kairo/pulsar-engine.webp" alt="Pulsar Engine" width="340" /> |
+| <img src="./kairo/veloura-labs.webp" alt="Veloura Labs" width="380" /> | <img src="./kairo/pulsar-engine.webp" alt="Pulsar Engine" width="380" /> |
+| <sub>`#0A1112` · `#67E8F9` · `#06B6D4`</sub> | <sub>`#120E0D` · `#FDA4AF` · `#E11D48`</sub> |
 
 ---
 
-## 🔒 Unlock `annoris/kairo-pro` (Full Downloadable Source Code)
+## What I Learned Building It
 
-This public repository (**[`annoris/kairo`](https://github.com/annorisfdez/kairo)**) showcases the **architecture, live GIF preview, engine teasers, and the public [`kairo/`](./kairo/) visual vault**.
-
-The **complete, production-ready, downloadable source code** (all Next.js 14 pages, custom GLSL shaders, Navier-Stokes FBO fluid solver, Rapier 3D scenes, GSAP/Lenis choreography, and build pipeline) lives in the private repository **`annoris/kairo-pro`** (invite-only; see [`CONTRIBUTING.md`](./CONTRIBUTING.md) for access & licensing).
-
-### 🏆 Contribute-to-Unlock Model (*Acceso Exclusivo para Contribuidores*)
-
-We reward builders who add value to the community. **Star this repo and complete any one of these paths to receive an official GitHub collaborator invite to `annoris/kairo-pro`:**
-
-1. **🛠️ Submit a Valuable Pull Request** to [`annoris/kairo`](https://github.com/annorisfdez/kairo) — architecture diagrams, GLSL/WebGL guides, performance notes, or translations.
-2. **🧠 Open a High-Signal Technical Issue** in [`annoris/kairo/issues`](https://github.com/annorisfdez/kairo/issues) — deep UX/WebGL audit, shader optimization ideas, or accessibility improvements.
-3. **🤝 Direct Collaboration / Sponsorship** — reach out via **[`CONTRIBUTING.md`](./CONTRIBUTING.md)** with your GitHub handle.
-
-👉 **Read [`CONTRIBUTING.md`](./CONTRIBUTING.md) for the exact step-by-step invite process.**
+- **Bridging DOM and WebGL color systems:** Updating CSS custom properties and GLSL shader uniforms from a single Zustand state action makes multi-palette route transitions feel completely cohesive.
+- **Unifying animation loops:** Running Lenis, GSAP, and React Three Fiber rendering under a coordinated `Tempus` RAF tick eliminates frame jitter and competing timers.
+- **GPU shader efficiency:** Implementing ping-pong FBO advection and procedural Perlin noise provides infinite sharpness at a fraction of the network cost of looping HD video files.
+- **Physics offloading with WASM:** Delegating rigid-body badge impulses to Rapier 3D keeps heavy collision math off the JavaScript UI thread.
 
 ---
 
-## 📣 Share KAIRO
+## Project Status & Future Improvements
 
-Love spatial web, WebGL shaders, and creative engineering? Help put **KAIRO** on the radar:
+**Current status:** Live, responsive, and deployed on GitHub Pages with 10/10 pre-rendered routes, visual vault assets in `./kairo/`, and full technical documentation in [`ARCHITECTURE.md`](./ARCHITECTURE.md).
 
-<div align="center">
-  <a href="https://twitter.com/intent/tweet?text=Just%20discovered%20KAIRO%20%E2%80%94%20Real-Time%20Navier-Stokes%20Fluid%20Simulation%20%2B%20GLSL%20Shaders%20%2B%20Rapier%203D%20Physics%20%2B%20GSAP%20in%20Next.js%2014%20%F0%9F%94%A5%20Built%20for%2060%20FPS%20Spatial%20Web%3A&url=https%3A%2F%2Fgithub.com%2Fannorisfdez%2Fkairo&hashtags=WebGL,ThreeJS,NextJS,CreativeCoding,GSAP">
-    <img src="https://img.shields.io/badge/Share%20on-X%20(Twitter)-0B0C10?style=for-the-badge&logo=x&logoColor=F2EFE9" alt="Share on X" />
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fgithub.com%2Fannorisfdez%2Fkairo">
-    <img src="https://img.shields.io/badge/Share%20on-LinkedIn-0B0C10?style=for-the-badge&logo=linkedin&logoColor=E5C17B" alt="Share on LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/annorisfdez/kairo/stargazers">
-    <img src="https://img.shields.io/badge/Star%20Repo-annorisfdez%2Fkairo-FF5722?style=for-the-badge&logo=github&logoColor=0B0C10" alt="Star annoris/kairo" />
-  </a>
-</div>
+**Planned improvements:**
+- Adaptive **GPU quality tiers** automatically reducing fluid FBO resolution on low-power mobile devices.
+- Optional **WebGL off / reduced-motion accessibility toggle** preserving the full editorial reading experience.
+- Expanded **post-processing bloom & grain controls** inside an optional developer debug drawer.
+- Additional **interactive 3D case-study artifacts** tailored to each featured project palette.
